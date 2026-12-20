@@ -1,0 +1,79 @@
+/* General Styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+}
+
+/* Header Styling */
+header {
+    background-color: #30649b;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Navigation Links */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Section Styling */
+section {
+    background-color: rgb(235, 242, 245);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+     
+}
+
+/* Heading Styling */
+h1, h2 {
+    color: #111e2c;
+}
+
+/* Image Styling */
+img {
+    width: 500px;
+    border-radius: 10px;
+    
+}
+
+/* Links */
+a {
+    color: #0879b9;
+}
+
+/* Table Styling */
+table {
+    border: 1px solid #999;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,td{
+    /* border: 1px solid #999; */
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #123456;
+    color: white;
+}
+
+.heading{
+
+    font-size: 24px;
+    color: red;
+}
+
+/* Footer */
+footer {
+    background-color: #123456;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
